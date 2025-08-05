@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Randy\\Desktop\\ImageWiz\\ImageWiz\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{66B78082-36E0-423A-9D7B-6B249E9424E2}|ImageWiz.csproj|c:\\users\\randy\\desktop\\imagewiz\\imagewiz\\rulercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66B78082-36E0-423A-9D7B-6B249E9424E2}|ImageWiz.csproj|solutionrelative:rulercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66B78082-36E0-423A-9D7B-6B249E9424E2}|ImageWiz.csproj|c:\\users\\randy\\desktop\\imagewiz\\imagewiz\\frmsaveforweb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66B78082-36E0-423A-9D7B-6B249E9424E2}|ImageWiz.csproj|solutionrelative:frmsaveforweb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66B78082-36E0-423A-9D7B-6B249E9424E2}|ImageWiz.csproj|c:\\users\\randy\\desktop\\imagewiz\\imagewiz\\frmoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66B78082-36E0-423A-9D7B-6B249E9424E2}|ImageWiz.csproj|solutionrelative:frmoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66B78082-36E0-423A-9D7B-6B249E9424E2}|ImageWiz.csproj|c:\\users\\randy\\desktop\\imagewiz\\imagewiz\\frmnew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66B78082-36E0-423A-9D7B-6B249E9424E2}|ImageWiz.csproj|solutionrelative:frmnew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66B78082-36E0-423A-9D7B-6B249E9424E2}|ImageWiz.csproj|c:\\users\\randy\\desktop\\imagewiz\\imagewiz\\models\\layer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66B78082-36E0-423A-9D7B-6B249E9424E2}|ImageWiz.csproj|solutionrelative:models\\layer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66B78082-36E0-423A-9D7B-6B249E9424E2}|ImageWiz.csproj|c:\\users\\randy\\desktop\\imagewiz\\imagewiz\\models\\imageproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66B78082-36E0-423A-9D7B-6B249E9424E2}|ImageWiz.csproj|solutionrelative:models\\imageproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66B78082-36E0-423A-9D7B-6B249E9424E2}|ImageWiz.csproj|c:\\users\\randy\\desktop\\imagewiz\\imagewiz\\models\\frmopacity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66B78082-36E0-423A-9D7B-6B249E9424E2}|ImageWiz.csproj|solutionrelative:models\\frmopacity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66B78082-36E0-423A-9D7B-6B249E9424E2}|ImageWiz.csproj|c:\\users\\randy\\desktop\\imagewiz\\imagewiz\\frmtoolbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66B78082-36E0-423A-9D7B-6B249E9424E2}|ImageWiz.csproj|solutionrelative:frmtoolbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66B78082-36E0-423A-9D7B-6B249E9424E2}|ImageWiz.csproj|c:\\users\\randy\\desktop\\imagewiz\\imagewiz\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66B78082-36E0-423A-9D7B-6B249E9424E2}|ImageWiz.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RulerControl.cs",
+              "DocumentMoniker": "C:\\Users\\Randy\\Desktop\\ImageWiz\\ImageWiz\\RulerControl.cs",
+              "RelativeDocumentMoniker": "RulerControl.cs",
+              "ToolTip": "C:\\Users\\Randy\\Desktop\\ImageWiz\\ImageWiz\\RulerControl.cs",
+              "RelativeToolTip": "RulerControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:17:32.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmSaveForWeb.cs",
+              "DocumentMoniker": "C:\\Users\\Randy\\Desktop\\ImageWiz\\ImageWiz\\frmSaveForWeb.cs",
+              "RelativeDocumentMoniker": "frmSaveForWeb.cs",
+              "ToolTip": "C:\\Users\\Randy\\Desktop\\ImageWiz\\ImageWiz\\frmSaveForWeb.cs",
+              "RelativeToolTip": "frmSaveForWeb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:17:26.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmOptions.cs",
+              "DocumentMoniker": "C:\\Users\\Randy\\Desktop\\ImageWiz\\ImageWiz\\frmOptions.cs",
+              "RelativeDocumentMoniker": "frmOptions.cs",
+              "ToolTip": "C:\\Users\\Randy\\Desktop\\ImageWiz\\ImageWiz\\frmOptions.cs",
+              "RelativeToolTip": "frmOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:17:25.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmNew.cs",
+              "DocumentMoniker": "C:\\Users\\Randy\\Desktop\\ImageWiz\\ImageWiz\\frmNew.cs",
+              "RelativeDocumentMoniker": "frmNew.cs",
+              "ToolTip": "C:\\Users\\Randy\\Desktop\\ImageWiz\\ImageWiz\\frmNew.cs",
+              "RelativeToolTip": "frmNew.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:17:20.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Layer.cs",
+              "DocumentMoniker": "C:\\Users\\Randy\\Desktop\\ImageWiz\\ImageWiz\\Models\\Layer.cs",
+              "RelativeDocumentMoniker": "Models\\Layer.cs",
+              "ToolTip": "C:\\Users\\Randy\\Desktop\\ImageWiz\\ImageWiz\\Models\\Layer.cs",
+              "RelativeToolTip": "Models\\Layer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:17:16.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ImageProject.cs",
+              "DocumentMoniker": "C:\\Users\\Randy\\Desktop\\ImageWiz\\ImageWiz\\Models\\ImageProject.cs",
+              "RelativeDocumentMoniker": "Models\\ImageProject.cs",
+              "ToolTip": "C:\\Users\\Randy\\Desktop\\ImageWiz\\ImageWiz\\Models\\ImageProject.cs",
+              "RelativeToolTip": "Models\\ImageProject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:17:13.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmOpacity.cs",
+              "DocumentMoniker": "C:\\Users\\Randy\\Desktop\\ImageWiz\\ImageWiz\\Models\\frmOpacity.cs",
+              "RelativeDocumentMoniker": "Models\\frmOpacity.cs",
+              "ToolTip": "C:\\Users\\Randy\\Desktop\\ImageWiz\\ImageWiz\\Models\\frmOpacity.cs",
+              "RelativeToolTip": "Models\\frmOpacity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:17:11.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmToolBox.cs",
+              "DocumentMoniker": "C:\\Users\\Randy\\Desktop\\ImageWiz\\ImageWiz\\frmToolBox.cs",
+              "RelativeDocumentMoniker": "frmToolBox.cs",
+              "ToolTip": "C:\\Users\\Randy\\Desktop\\ImageWiz\\ImageWiz\\frmToolBox.cs",
+              "RelativeToolTip": "frmToolBox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T23:42:29.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Randy\\Desktop\\ImageWiz\\ImageWiz\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Randy\\Desktop\\ImageWiz\\ImageWiz\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T23:26:38.838Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

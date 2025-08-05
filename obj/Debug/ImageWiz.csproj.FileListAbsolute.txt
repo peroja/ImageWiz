@@ -1,0 +1,15 @@
+C:\Users\Randy\Desktop\ImageWiz\ImageWiz\bin\Debug\ImageWiz.exe.config
+C:\Users\Randy\Desktop\ImageWiz\ImageWiz\bin\Debug\ImageWiz.exe
+C:\Users\Randy\Desktop\ImageWiz\ImageWiz\bin\Debug\ImageWiz.pdb
+C:\Users\Randy\Desktop\ImageWiz\ImageWiz\obj\Debug\ImageWiz.csproj.AssemblyReference.cache
+C:\Users\Randy\Desktop\ImageWiz\ImageWiz\obj\Debug\ImageWiz.Form1.resources
+C:\Users\Randy\Desktop\ImageWiz\ImageWiz\obj\Debug\ImageWiz.frmNew.resources
+C:\Users\Randy\Desktop\ImageWiz\ImageWiz\obj\Debug\ImageWiz.frmSettings.resources
+C:\Users\Randy\Desktop\ImageWiz\ImageWiz\obj\Debug\ImageWiz.frmSaveForWeb.resources
+C:\Users\Randy\Desktop\ImageWiz\ImageWiz\obj\Debug\ImageWiz.frmToolBox.resources
+C:\Users\Randy\Desktop\ImageWiz\ImageWiz\obj\Debug\ImageWiz.Properties.Resources.resources
+C:\Users\Randy\Desktop\ImageWiz\ImageWiz\obj\Debug\ImageWiz.csproj.GenerateResource.cache
+C:\Users\Randy\Desktop\ImageWiz\ImageWiz\obj\Debug\ImageWiz.csproj.CoreCompileInputs.cache
+C:\Users\Randy\Desktop\ImageWiz\ImageWiz\obj\Debug\ImageWiz.exe
+C:\Users\Randy\Desktop\ImageWiz\ImageWiz\obj\Debug\ImageWiz.pdb
+C:\Users\Randy\Desktop\ImageWiz\ImageWiz\obj\Debug\ImageWiz.exe.config

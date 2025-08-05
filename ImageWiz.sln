@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageWiz", "ImageWiz.csproj", "{66B78082-36E0-423A-9D7B-6B249E9424E2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{66B78082-36E0-423A-9D7B-6B249E9424E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66B78082-36E0-423A-9D7B-6B249E9424E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66B78082-36E0-423A-9D7B-6B249E9424E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66B78082-36E0-423A-9D7B-6B249E9424E2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5F43D3E6-9BFB-4367-8F59-3484D8CCC1CC}
+	EndGlobalSection
+EndGlobal
